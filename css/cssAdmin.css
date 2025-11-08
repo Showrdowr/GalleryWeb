@@ -1,0 +1,96 @@
+/* General Styles */
+html, body {
+    height: 100%;
+    margin: 0; /* กำจัดระยะขอบเริ่มต้น */
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-color: #f0f2f5; /* เปลี่ยนสีพื้นหลังเพื่อความนุ่มนวล */
+}
+
+.container {
+    flex: 1; /* ให้เนื้อหาขยายเต็มที่ */
+    max-width: 1200px; /* กำหนดความกว้างสูงสุด */
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Navbar Styles */
+.navbar {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ffcc33;
+}
+
+.navbar-brand:hover {
+    color: #f02f2f;
+}
+
+/* Card Styles */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s; /* เปลี่ยนแปลงระยะเวลา */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* เพิ่มเอฟเฟกต์ hover */
+}
+
+.card-header {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.card-title {
+    font-size: 1.5rem; /* ขนาดฟอนต์ที่เหมาะสม */
+    margin: 0;
+    margin-bottom: 10px; /* เพิ่มระยะห่างด้านล่าง */
+}
+
+.card-body {
+    text-align: center; /* จัดกึ่งกลางเนื้อหา */
+}
+
+/* Button Styles */
+.btn-danger {
+    background-color: #f02f2f;
+    border-color: #f02f2f;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-danger:hover {
+    background-color: #ff4747;
+    border-color: #ff4747;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+}
+
+/* Table Styles */
+.table td, .table th {
+    padding: 15px; /* ปรับระยะห่างให้เท่ากัน */
+    vertical-align: middle; /* จัดแนวให้อยู่กลางเซลล์ */
+}
+
+/* Footer Styles */
+footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}

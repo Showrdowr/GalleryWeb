@@ -1,0 +1,163 @@
+/* General Styles */
+:root {
+    --primary-color: #f02f2f;
+    --secondary-color: #ffcc33;
+    --text-color: #333;
+    --hover-color: #fff;
+}
+
+body, html {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styles */
+header {
+    background-color: var(--primary-color);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* Main Content Styles */
+main {
+    flex: 1; /* ทำให้เนื้อหากินพื้นที่ว่างที่เหลือ */
+    margin: 20px;
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    position: relative; /* ทำให้ Footer มีตำแหน่งที่ชัดเจน */
+    bottom: 0; /* ชิดด้านล่าง */
+    width: 100%; /* ยืดเต็มความกว้าง */
+}
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    margin-right: 20px;
+    font-size: 15px;
+}
+
+.social-icons a img {
+    width: 30px;
+    margin: 0 10px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .banner, .novel, .fanart {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .banner-image, .novel-image, .fanart-image {
+        width: 100%;
+    }
+
+    .banner-text, .novel-info, .fanart-info {
+        width: 100%;
+    }
+
+    h2 {
+        font-size: 48px;
+    }
+
+    .button {
+        font-size: 18px;
+    }
+
+    .footer-links a {
+        font-size: 14px;
+    }
+}
+
+/* Login Styles */
+.login {
+    overflow: hidden;
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto; /* จัดกึ่งกลาง */
+    margin-top: auto;
+    transform: translate(-50%, -50%);
+}
+
+.login::before, .login::after {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 40%;
+    z-index: -1;
+}
+
+.login::before {
+    left: 40%;
+    bottom: -130%;
+    background-color: rgba(69, 105, 144, 0.15);
+    animation: wawes 6s infinite linear;
+}
+
+.login::after {
+    left: 35%;
+    bottom: -125%;
+    background-color: rgba(2, 128, 144, 0.2);
+    animation: wawes 7s infinite;
+}
+
+@keyframes wawes {
+    from { transform: rotate(0); }
+    to { transform: rotate(360deg); }
+}
+
+.login > input {
+    display: block;
+    border-radius: 5px;
+    font-size: 16px;
+    background: white;
+    width: 100%;
+    border: 0;
+    padding: 10px 10px;
+    margin: 15px 0;
+}
+
+.login > button {
+    cursor: pointer;
+    color: #fff;
+    font-size: 16px;
+    text-transform: uppercase;
+    width: 100%;
+    border: 0;
+    padding: 10px 0;
+    margin-top: 10px;
+    border-radius: 5px;
+    background-color: rgba(244, 91, 105, 1);
+    transition: background-color 300ms;
+}
+
+.login > button:hover {
+    background-color: rgba(233, 75, 89, 1);
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* กำหนดจำนวนคอลัมน์อัตโนมัติตามขนาดหน้าจอ */
+    gap: 15px; /* ระยะห่างระหว่างไอเท็มในกริด */
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column; /* จัดการการ์ดในแนวตั้ง */
+}
